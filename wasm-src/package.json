@@ -1,0 +1,14 @@
+{
+  "name": "gjg-prenomina-wasm",
+  "version": "1.0.0",
+  "description": "Módulo WebAssembly de cálculo de prenómina (AssemblyScript)",
+  "private": true,
+  "scripts": {
+    "build": "asc assembly/index.ts --outFile ../assets/wasm/prenomina.wasm --optimize --runtime stub --use abort=",
+    "test": "node test.mjs"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "assemblyscript": "0.28.20"
+  }
+}

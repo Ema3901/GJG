@@ -45,5 +45,3 @@ npm install
 npm run build
 npm test
 ```
-
-Las imágenes son de StockSnap.io (licencia CC0, de uso libre).
